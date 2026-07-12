@@ -2,7 +2,7 @@
 # 
 eval "$(conda shell.bash hook)"
 
-conda activate af3_2
+conda activate af3
 
 python alphafold3.py --task binding_site --input example_inputs/9natcom.fasta
 python alphafold3.py --task affinity --input example_inputs/9natcom.csv
