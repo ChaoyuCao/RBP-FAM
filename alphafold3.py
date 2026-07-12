@@ -65,10 +65,14 @@ if __name__ == '__main__':
     msa_dir = f'{args.af3_dir}/structs'
     check_dir(json_dir)
     check_dir(msa_dir)
-    
+
+    if args.task == 'binding_site':
+        compl = False
+    else:
+        compl = True
     print('Start running AlphaFold 3...')
     run_alphafold3_prediction(data_dict, cpu_num=args.cpu_num, 
-                              compl=args.compl,
+                              compl=compl,
                               json_dir=json_dir,
                               msa_dir=msa_dir,
                               alphafold_3_dir=args.af3_exec_dir)
