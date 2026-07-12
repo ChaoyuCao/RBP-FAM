@@ -1,0 +1,2 @@
+protein_id,fasta_filepath,cif_filepath
+MERSCOV,results\binding\example\binding_site_results.fasta,AF3_pred\structs\merscov\predicted\merscov\merscov_model.cif
