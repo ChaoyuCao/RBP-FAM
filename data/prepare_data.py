@@ -311,7 +311,7 @@ class DataGenerator(Dataset):
             torch.sum((rna_core[:, None] - protein_core[None]) ** 2, dim=-1)
         )
         distance = torch.cat(
-            [distance_map.min(dim=-1).values, distance_map.min(dim=0).values]
+            [distance_map.min(dim=0).values, distance_map.min(dim=-1).values]
         )
         distance = 1 - distance / distance.max().clamp_min(1e-6) + 1e-6
         edge_index = radius_graph(
