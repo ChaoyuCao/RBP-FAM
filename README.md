@@ -80,3 +80,25 @@ python binding_viewer.py --save_dir results/binding/example --task_info results/
 ### Binding-affinity prediction
 
 Binding-affinity predictions are written to a CSV file.
+
+## Citation
+
+If you find RBP-FAM useful in your research, please cite:
+
+> Cao, C., Du, J., Li, Z., Zhang, H., Yao, C., Li, A., Li, B., Xu, X., Xu, F., Wen, T., & You, M. (2026). RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations. *Bioinformatics*, btag922. https://doi.org/10.1093/bioinformatics/btag922
+
+### BibTeX
+
+```bibtex
+@article{cao2026rbpfam,
+  title   = {{RBP-FAM}: Sequence-Input Functional Annotation of {RNA}-Binding Proteins Using Graph Neural Networks and {AlphaFold3}-Derived Representations},
+  author  = {Cao, Chaoyu and Du, Jinpei and Li, Zedong and Zhang, Haoqing and Yao, Chunyan and Li, Ang and Li, Bin and Xu, Xiayu and Xu, Feng and Wen, Ting and You, Minli},
+  journal = {Bioinformatics},
+  pages   = {btag922},
+  year    = {2026},
+  month   = {12},
+  issn    = {1367-4811},
+  doi     = {10.1093/bioinformatics/btag922},
+  url     = {https://doi.org/10.1093/bioinformatics/btag922}
+}
+```
